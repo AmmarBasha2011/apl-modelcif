@@ -1,20 +1,20 @@
 {
-  "name": "modelcif",
-  "package": "modelcif",
-  "version": "1.0.0",
-  "title": "مكتبة modelcif — مكتبة modelcif للغة APL للغة APL",
-  "description": "مكتبة modelcif للغة APL. كلمات عربية للغة APL تلف حزمة modelcif.",
-  "entry": "modelcif_funcs.py",
-  "license": "PSF-2.0",
-  "python": ">=3.9",
-  "requires": [
-    "modelcif"
-  ],
-  "libraries": [],
-  "keywords": [
-    "apl",
-    "arabic",
-    "modelcif"
-  ],
-  "homepage": "https://github.com/AmmarBasha2011/apl-modelcif"
+ "name": "modelcif",
+ "package": "modelcif",
+ "version": "1.0.0",
+ "title": "مكتبة modelcif للغة APL",
+ "description": "مكتبة modelcif للغة APL. كلمات عربية للغة APL تلف حزمة modelcif.",
+ "entry": "modelcif_funcs.py",
+ "license": "PSF-2.0",
+ "python": ">=3.9",
+ "requires": [
+  "modelcif"
+ ],
+ "libraries": [],
+ "keywords": [
+  "apl",
+  "arabic",
+  "modelcif"
+ ],
+ "homepage": "https://github.com/AmmarBasha2011/apl-modelcif"
 }
